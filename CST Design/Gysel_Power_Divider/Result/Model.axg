@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry creator="modeler" version="20170928">
+  <Objects>
+    <Object name="Lumped Elements\Folder1:element1" id="14">
+      <FatArrow dimension="10 10 10" direction="1.60020005703 0 0" material="$WireMaterial$" position="44.99509811401 66.6370010376 1.549499988556" short="element1" text="Folder1:element1"/>
+      <LineSet material="$WireMaterial$" points="44.19499969482 66.6370010376 1.549499988556 45.7952003479 66.6370010376 1.549499988556" stripped="1"/>
+    </Object>
+    <Object name="Lumped Elements\Folder1:element2" id="15">
+      <FatArrow dimension="10 10 10" direction="1.60020005703 0 0" material="$WireMaterial$" position="44.99509811401 20.77099990845 1.549499988556" short="element2" text="Folder1:element2"/>
+      <LineSet material="$WireMaterial$" points="44.19499969482 20.77099990845 1.549499988556 45.7952003479 20.77099990845 1.549499988556" stripped="1"/>
+    </Object>
+    <Object name="Ports\port1" id="16">
+      <LineSet material="$PortMaterial$" points="-0.004999999888241 30.60576057434 0.01700000092387 -0.004999999888241 56.86624145508 0.01700000092387 -0.004999999888241 56.86624145508 13.00323963165 -0.004999999888241 30.60576057434 13.00323963165 -0.004999999888241 30.60576057434 0.01700000092387" short="1" stripped="1" text="1"/>
+    </Object>
+    <Object name="Ports\port2" id="17">
+      <LineSet material="$PortMaterial$" points="7.219759941101 0.4510000050068 13.00323963165 33.48023986816 0.4510000050068 13.00323963165 33.48023986816 0.4510000050068 0.01700000092387 7.219759941101 0.4510000050068 0.01700000092387 7.219759941101 0.4510000050068 13.00323963165" short="2" stripped="1" text="2"/>
+    </Object>
+    <Object name="Ports\port3" id="18">
+      <LineSet material="$PortMaterial$" points="7.219759941101 87.02100372314 13.00323963165 33.48023986816 87.02100372314 13.00323963165 33.48023986816 87.02100372314 0.01700000092387 7.219759941101 87.02100372314 0.01700000092387 7.219759941101 87.02100372314 13.00323963165" short="3" stripped="1" text="3"/>
+    </Object>
+  </Objects>
+  <Materials/>
+  <Groups/>
+</CSTAuxiliaryGeometry>

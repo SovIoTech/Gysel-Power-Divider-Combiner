@@ -1,0 +1,6 @@
+<!DOCTYPE DisplayAttributes>
+<Lpp_Differences_List>
+    <LPP rgb="16777215" purpose="drawing" mode="2" layer="packages"/>
+    <LPP purpose="drawing" visible="1" protect="0" layer="silk_screen2"/>
+    <LPP rgb="255" purpose="drawing" layer="solder_mask" fill="18"/>
+</Lpp_Differences_List>

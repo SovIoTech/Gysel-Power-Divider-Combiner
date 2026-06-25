@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<AdsTranslatorSetupFile Version="1.0">
+    <Import>
+        <ZeroSuppression>Leading</ZeroSuppression>
+        <CoordMode>AbsoluteCMode</CoordMode>
+        <NumIntegerDigits>2</NumIntegerDigits>
+        <NumFractionalDigits>4</NumFractionalDigits>
+        <Unit>inch</Unit>
+        <Layers />
+    </Import>
+    <Export>
+        <FileFormat>RS274X</FileFormat>
+        <ZeroSuppression>Leading</ZeroSuppression>
+        <CoordMode>AbsoluteCMode</CoordMode>
+        <NumIntegerDigits>2</NumIntegerDigits>
+        <NumFractionalDigits>4</NumFractionalDigits>
+        <XOffset>0</XOffset>
+        <YOffset>0</YOffset>
+        <Scale>1</Scale>
+        <OpenLineWidth>0.025</OpenLineWidth>
+        <SingleFile>0</SingleFile>
+        <Unit>inch</Unit>
+        <Flatten>0</Flatten>
+        <PathsAsPolygons>1</PathsAsPolygons>
+        <HoleFormat>Holes As Cutlines</HoleFormat>
+        <Layers>
+            <Layer EecadLayer="bound:drawing" AdsLayer="bound:drawing" Transfer="1" />
+            <Layer EecadLayer="cond2:drawing" AdsLayer="cond2:drawing" Transfer="1" />
+            <Layer EecadLayer="cond:drawing" AdsLayer="cond:drawing" Transfer="1" />
+            <Layer EecadLayer="default:drawing" AdsLayer="default:drawing" Transfer="1" />
+            <Layer EecadLayer="diel:drawing" AdsLayer="diel:drawing" Transfer="1" />
+            <Layer EecadLayer="hole:drawing" AdsLayer="hole:drawing" Transfer="1" />
+            <Layer EecadLayer="packages:drawing" AdsLayer="packages:drawing" Transfer="1" />
+            <Layer EecadLayer="silk_screen:drawing" AdsLayer="silk_screen:drawing" Transfer="1" />
+            <Layer EecadLayer="solder_mask:drawing" AdsLayer="solder_mask:drawing" Transfer="1" />
+        </Layers>
+        <SingleFileFilename></SingleFileFilename>
+        <DrillLayers>
+            <Layer LayerName="cond:drawing" LayerNumber="1" DrillExport="0">
+                <DrillDiameterMap DrawDiameter="40000" ToolDiameter="40000" />
+            </Layer>
+            <Layer LayerName="hole:drawing" LayerNumber="5" DrillExport="1">
+                <DrillDiameterMap DrawDiameter="8000" ToolDiameter="8000" />
+                <DrillDiameterMap DrawDiameter="28000" ToolDiameter="28000" />
+            </Layer>
+            <Layer LayerName="solder_mask:drawing" LayerNumber="32" DrillExport="0">
+                <DrillDiameterMap DrawDiameter="40000" ToolDiameter="40000" />
+            </Layer>
+        </DrillLayers>
+        <AutoMerge>0</AutoMerge>
+        <ImportNegativeLayerAsSlotLayer>0</ImportNegativeLayerAsSlotLayer>
+        <CreateComponentsInFolder>1</CreateComponentsInFolder>
+        <SelectedDesignName></SelectedDesignName>
+        <VectorizeText>1</VectorizeText>
+        <LayerStackup>1</LayerStackup>
+        <Polarity>
+            <Layer EecadLayer="bound:drawing" Polarity="Positive" />
+            <Layer EecadLayer="cond2:drawing" Polarity="Positive" />
+            <Layer EecadLayer="cond:drawing" Polarity="Positive" />
+            <Layer EecadLayer="default:drawing" Polarity="Positive" />
+            <Layer EecadLayer="diel:drawing" Polarity="Negative" />
+            <Layer EecadLayer="hole:drawing" Polarity="Positive" />
+            <Layer EecadLayer="packages:drawing" Polarity="Positive" />
+            <Layer EecadLayer="silk_screen:drawing" Polarity="Positive" />
+            <Layer EecadLayer="solder_mask:drawing" Polarity="Negative" />
+        </Polarity>
+        <Nets />
+        <Components />
+    </Export>
+</AdsTranslatorSetupFile>

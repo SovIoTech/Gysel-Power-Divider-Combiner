@@ -1,0 +1,5 @@
+jobName=EmPpMsgs
+jobType=emprep
+designName=Gysel_Power_Combiner_lib:GPC Layout Microstrip (EM-SIM):layout
+ruleFilePath=
+addInfo="EM preprocessor messages displayed as DRC errors"

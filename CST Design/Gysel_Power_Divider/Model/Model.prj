@@ -1,0 +1,21 @@
+[Version]
+2
+[ProjectVersion]
+'# MWS Version: Version 2020.1 - Oct 21 2019 - ACIS 29.0.1 -
+[Author]
+DELL
+[Mesh Cells]
+28,341
+[Mesh Type]
+Hexahedral
+[Last Problem Type]
+High Frequency
+[Last Solver Type]
+HF Time Domain
+[Last Solver Type Abb]
+t
+[Results]
+Time Domain: S-Parameter
+[Modeler Unique ID]
+5:gysel_power_divider.cst?3927ffcf8dcafadf07068bdde1fd6023?10521:numberofparameters=2:port=1>mode=1>zre=0>zim=0?port=2>mode=1>zre=0>zim=0?port=3>mode=1>zre=0>zim=0::gysel pwd v1p2_1.sab>50a2e0027973ed49cf7e0f919c5f8633>154957?gysel pwd v1p2_1.dxf>b102bf3cc8e941a5431eea0256a589a2>170053:h?mt
+[Comment]

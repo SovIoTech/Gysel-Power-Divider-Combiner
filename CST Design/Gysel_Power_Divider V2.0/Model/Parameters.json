@@ -1,0 +1,20 @@
+{
+    "parameters": [
+        {
+            "expr": "0.017",
+            "name": "mt",
+            "value": "0.017"
+        },
+        {
+            "expr": "1.524",
+            "name": "h",
+            "value": "1.524"
+        },
+        {
+            "expr": "0.25",
+            "name": "offset",
+            "value": "0.25"
+        }
+    ],
+    "version": 1
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry creator="modeler" version="20170928">
+  <Objects>
+    <Object name="Lumped Elements\Folder1:element1" id="32">
+      <FatArrow dimension="10 10 10" direction="10 0 0" material="$WireMaterial$" position="50.81999969482 57.45500183105 1.549499988556" short="element1" text="Folder1:element1"/>
+      <LineSet material="$WireMaterial$" points="45.81999969482 57.45500183105 1.549499988556 55.81999969482 57.45500183105 1.549499988556" stripped="1"/>
+    </Object>
+    <Object name="Lumped Elements\Folder1:element2" id="33">
+      <FatArrow dimension="10 10 10" direction="10 0 0" material="$WireMaterial$" position="50.81999969482 20.35499954224 1.549499988556" short="element2" text="Folder1:element2"/>
+      <LineSet material="$WireMaterial$" points="45.81999969482 20.35499954224 1.549499988556 55.81999969482 20.35499954224 1.549499988556" stripped="1"/>
+    </Object>
+    <Object name="Ports\port1" id="34">
+      <LineSet material="$PortMaterial$" points="0 25.7747592926 0.01700000092387 0 52.03524017334 0.01700000092387 0 52.03524017334 13.00323963165 0 25.7747592926 13.00323963165 0 25.7747592926 0.01700000092387" short="1" stripped="1" text="1"/>
+    </Object>
+    <Object name="Ports\port2" id="35">
+      <LineSet material="$PortMaterial$" points="7.224760055542 0 13.00323963165 33.48524093628 0 13.00323963165 33.48524093628 0 0.01700000092387 7.224760055542 0 0.01700000092387 7.224760055542 0 13.00323963165" short="2" stripped="1" text="2"/>
+    </Object>
+    <Object name="Ports\port3" id="36">
+      <LineSet material="$PortMaterial$" points="7.224760055542 77.80999755859 13.00323963165 33.48524093628 77.80999755859 13.00323963165 33.48524093628 77.80999755859 0.01700000092387 7.224760055542 77.80999755859 0.01700000092387 7.224760055542 77.80999755859 13.00323963165" short="3" stripped="1" text="3"/>
+    </Object>
+  </Objects>
+  <Materials/>
+  <Groups/>
+</CSTAuxiliaryGeometry>
